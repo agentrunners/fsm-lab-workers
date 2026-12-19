@@ -492,3 +492,4 @@
 {"id":"e492","ts":"2026-12-18T22:49:06.593Z","applied":false,"kind":"TICK","actor":"watchdog","event_id":"watchdog-scan-1797634146593","note":"watchdog-scan (audit-only deadman marker — the scan completed; no state change, no seq bump)"}
 {"id":"e493","ts":"2026-12-19T01:46:57.494Z","applied":false,"kind":"TICK","actor":"watchdog","event_id":"watchdog-scan-1797644817494","note":"watchdog-scan (audit-only deadman marker — the scan completed; no state change, no seq bump)"}
 {"id":"e494","ts":"2026-12-19T07:09:15.988Z","applied":false,"kind":"TICK","actor":"watchdog","event_id":"watchdog-scan-1797664155988","note":"watchdog-scan (audit-only deadman marker — the scan completed; no state change, no seq bump)"}
+{"id":"e495","ts":"2026-12-19T13:16:15.710Z","applied":false,"kind":"TICK","actor":"watchdog","event_id":"watchdog-scan-1797686175710","note":"watchdog-scan (audit-only deadman marker — the scan completed; no state change, no seq bump)"}
