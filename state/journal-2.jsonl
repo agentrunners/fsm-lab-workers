@@ -22,3 +22,4 @@
 {"id":"e522","ts":"2026-12-25T19:59:13.075Z","applied":false,"kind":"TICK","actor":"watchdog","event_id":"watchdog-scan-1798228753075","note":"watchdog-scan (audit-only deadman marker — the scan completed; no state change, no seq bump)"}
 {"id":"e523","ts":"2026-12-25T23:52:34.245Z","applied":false,"kind":"TICK","actor":"watchdog","event_id":"watchdog-scan-1798242754245","note":"watchdog-scan (audit-only deadman marker — the scan completed; no state change, no seq bump)"}
 {"id":"e524","ts":"2026-12-26T04:50:30.945Z","applied":false,"kind":"TICK","actor":"watchdog","event_id":"watchdog-scan-1798260630945","note":"watchdog-scan (audit-only deadman marker — the scan completed; no state change, no seq bump)"}
+{"id":"e525","ts":"2026-12-26T11:24:28.563Z","applied":false,"kind":"TICK","actor":"watchdog","event_id":"watchdog-scan-1798284268563","note":"watchdog-scan (audit-only deadman marker — the scan completed; no state change, no seq bump)"}
